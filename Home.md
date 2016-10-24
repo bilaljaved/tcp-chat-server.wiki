@@ -15,3 +15,5 @@ User can create a room by giving a name
 A chat room can be deleted by it's creator only
 * "/leave"
 User can leave a room by using this command.
+* "/quit"
+Use to disconnect
