@@ -1,12 +1,12 @@
 Welcome to the tcp-chat-server wiki!
 
 User can connect to this server using telnet
-e.g. telnet 172.54.45.34 5000
+e.g. telnet 54.214.141.106 5000
 
 Following command are supported by the server
 
 * "/rooms"
-List down all available chat rooms with current user count
+List down all available chat rooms with current users count
 * "/join [room name]"
 User can join a room given its name.
 * "/create_room [room name]"
