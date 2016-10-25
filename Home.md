@@ -12,8 +12,8 @@ User can join a room given its name.
 * "/create_room [room name]"
 User can create a room by giving a name
 * "/delete_rooom [room name]"
-A chat room can be deleted by it's creator only
+A chat room can be deleted by it's creator only (all users are kicked out of chat room if a room is deleted)
 * "/leave"
-User can leave a room by using this command.
+User can leave a room by using this command. (creator of the room can also leave the room and join it later or delete it using delete_room command)
 * "/quit"
 Use to disconnect
