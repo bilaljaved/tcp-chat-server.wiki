@@ -18,4 +18,4 @@ User can leave a room by using this command. (creator of the room can also leave
 * "**/quit**"
 Use to disconnect
 * "**/poke|ping|private [username] [Message(optional)]**"
-Use to disconnect
+Use to send private message to a user
