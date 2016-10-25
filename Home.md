@@ -17,3 +17,5 @@ A chat room can be deleted by it's creator only (all users are kicked out of cha
 User can leave a room by using this command. (creator of the room can also leave the room and join it later or delete it using delete_room command)
 * "**/quit**"
 Use to disconnect
+* "**/poke|ping|private [username] [Message(optional)]**"
+Use to disconnect
